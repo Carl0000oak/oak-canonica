@@ -12,6 +12,13 @@ def _build_functions() -> Dict[str, Callable[[NDArray[np.float64]], NDArray[np.f
         "raiz4": lambda u: np.maximum(u, 0.0) ** 0.25,
         "log1p": lambda u: np.log1p(np.maximum(u, 0.0)),
         "sqrt": lambda u: np.sqrt(np.maximum(u, 0.0)),
+        "4": lambda u: np.maximum(u, 0.0) ** (1.0 / 4.0),
+        "8": lambda u: np.maximum(u, 0.0) ** (1.0 / 8.0),
+        "13": lambda u: np.maximum(u, 0.0) ** (1.0 / 13.0),
+        "14": lambda u: np.maximum(u, 0.0) ** (1.0 / 14.0),
+        "ln": lambda u: np.log1p(np.maximum(u, 0.0)),
+        "arcsec": lambda u: np.arccos(1.0 / (1.0 + np.maximum(u, 0.0))),
+        "arctg": lambda u: np.arctan(np.maximum(u, 0.0)),
     }
 
 
